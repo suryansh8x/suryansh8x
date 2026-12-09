@@ -39,7 +39,6 @@ React · Next.js
 ## Elsewhere
 
 - [Portfolio repository](https://github.com/suryansh8x/portfolio)
-- [LinkedIn](https://www.linkedin.com/in/suryanshshuklahere/)
 
 ---
 
